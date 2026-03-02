@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Florian Oliveira</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    width: 100%;
+    background-color: #1f3c88;
+    padding: 15px 0;
+    text-align: center;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* HEADER */
+
+header {
+    padding-top: 120px;
+    background: white;
+    padding-bottom: 40px;
+}
+
+.header-container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* CONTACT INFOS HAUT GAUCHE */
+
+.contact-top {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.contact-top a {
+    color: #1f3c88;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* PHOTO + NOM */
+
+.profile-center {
+    text-align: center;
+    flex: 1;
+}
+
+.profile-center img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #1f3c88;
+}
+
+.profile-center h1 {
+    margin: 15px 0 5px 0;
+}
+
+.profile-center p {
+    color: #555;
+    font-size: 18px;
+}
+
+/* SECTIONS */
+
+section {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #1f3c88;
+    border-bottom: 3px solid #1f3c88;
+    padding-bottom: 8px;
+}
+
+.job {
+    margin-bottom: 25px;
+}
+
+.job-title {
+    font-weight: bold;
+}
+
+.date {
+    font-size: 14px;
+    color: #777;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* CONTACT FORM */
+
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.contact-form button {
+    padding: 14px;
+    background-color: #1f3c88;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #16306d;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    section {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#profil">Profil</a>
+    <a href="#competences">Compétences</a>
+    <a href="#experiences">Expériences</a>
+    <a href="#formation">Formation</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <div class="header-container">
+
+        <!-- INFOS EN HAUT À GAUCHE -->
+        <div class="contact-top">
+            <strong>Adresse :</strong><br>
+            1 Place du Vallat<br>
+            43150 Le Monastier<br><br>
+
+            <strong>Email :</strong><br>
+            <a href="mailto:oliveiraflorian45500@gmail.com">
+                oliveiraflorian45500@gmail.com
+            </a><br><br>
+
+            <strong>Téléphone :</strong><br>
+            <a href="tel:+33767065837">
+                07.67.06.58.37
+            </a><br><br>
+
+            Permis B
+        </div>
+
+        <!-- PHOTO + NOM -->
+        <div class="profile-center">
+            <img src="photo.jpg" alt="Photo Florian Oliveira">
+            <h1>Florian Oliveira</h1>
+            <p>Enseignant Maintenance des Véhicules – BAC PRO</p>
+        </div>
+
+    </div>
+</header>
+
+<section id="profil">
+    <h2>Profil</h2>
+    <p>
+        Déterminé, sérieux, autonome, curieux et polyvalent,
+        je possède un fort sens des responsabilités.
+        J’apprécie les challenges ainsi que le sentiment d’utilité
+        au sein d’un collectif, notamment dans les projets
+        à dimension pédagogique et technique.
+    </p>
+</section>
+
+<section id="competences">
+    <h2>Compétences</h2>
+    <ul>
+        <li>Maintenance automobile et diagnostic</li>
+        <li>Pédagogie et gestion de classe</li>
+        <li>Accompagnement et orientation des élèves</li>
+        <li>Relation client et gestion d’équipe</li>
+        <li>Outils numériques : Word, Excel, PowerPoint, Capcut, Pronote</li>
+    </ul>
+</section>
+
+<section id="experiences">
+    <h2>Expériences professionnelles</h2>
+    <div class="job">
+        <div class="job-title">Enseignant Maintenance des véhicules BAC PRO</div>
+        <div class="date">2020 – Aujourd’hui – Lycée Charles et Adrien Dupuy</div>
+    </div>
+    <!-- (Tu peux laisser le reste identique à la version précédente) -->
+</section>
+
+<section id="formation">
+    <h2>Formation</h2>
+    <p>BAC PRO Maintenance des véhicules (option A)</p>
+    <p>BEP de mécanique automobile</p>
+    <p>CAP de mécanique automobile</p>
+    <p>Brevet des collèges</p>
+</section>
+
+<section id="contact">
+    <h2>Me contacter</h2>
+
+    <form action="https://formsubmit.co/oliveiraflorian45500@gmail.com" method="POST" class="contact-form">
+        <input type="hidden" name="_captcha" value="false">
+
+        <input type="text" name="name" placeholder="Votre nom" required>
+        <input type="email" name="email" placeholder="Votre email" required>
+        <textarea name="message" placeholder="Votre message" rows="6" required></textarea>
+
+        <button type="submit">Envoyer</button>
+    </form>
+
+</section>
+
+</body>
+</html>
